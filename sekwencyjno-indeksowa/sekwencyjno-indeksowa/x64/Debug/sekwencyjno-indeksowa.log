@@ -1,0 +1,4 @@
+﻿  sekwencyjno-indeksowa.cpp
+D:\studia\3_rok\SBD\Sekwencyjno-indeksowa\sekwencyjno-indeksowa\sekwencyjno-indeksowa\sekwencyjno-indeksowa.cpp(53,29): warning C4267: "inicjowanie": konwersja z "size_t" do "int", możliwa utrata danych
+D:\studia\3_rok\SBD\Sekwencyjno-indeksowa\sekwencyjno-indeksowa\sekwencyjno-indeksowa\sekwencyjno-indeksowa.cpp(149,33): warning C4244: "return": konwersja z "std::streamoff" do "long", możliwa utrata danych
+  sekwencyjno-indeksowa.vcxproj -> D:\studia\3_rok\SBD\Sekwencyjno-indeksowa\sekwencyjno-indeksowa\x64\Debug\sekwencyjno-indeksowa.exe

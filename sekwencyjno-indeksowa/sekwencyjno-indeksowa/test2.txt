@@ -1,0 +1,16 @@
+gentest 15
+build
+show
+add 32 4
+add 452 25
+add 124 13
+add 131 141
+add 314 332
+scan
+show
+add 100 23
+show
+del 32
+update 131 420
+show
+scan
